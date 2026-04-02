@@ -1,0 +1,424 @@
+6
+85
+0 "Jogos Vorazes"
+1 "Em Chamas"
+2 "A Esperanca"
+3 "A Cantiga dos Passaros e das Serpentes"
+4 "Divergente"
+5 "Insurgente"
+6 "Convergente"
+7 "Quatro"
+8 "Maze Runner"
+9 "Prova de Fogo"
+10 "Cura Mortal"
+11 "Ordem de Exterminio"
+12 "Legend"
+13 "Prodigy"
+14 "Champion"
+15 "A Selecao"
+16 "A Elite"
+17 "A Escolha"
+18 "A Herdeira"
+19 "A Coroa"
+20 "Caraval"
+21 "Lendario"
+22 "Finale"
+23 "Six of Crows"
+24 "Crooked Kingdom"
+25 "Sombra e Ossos"
+26 "Sol e Tormenta"
+27 "Ruina e Ascensao"
+28 "Trono de Vidro"
+29 "Coroa da Meia Noite"
+30 "Herdeira do Fogo"
+31 "Rainha das Sombras"
+32 "Imperio de Tempestades"
+33 "Corte de Espinhos e Rosas"
+34 "Corte de Nevoa e Furia"
+35 "Corte de Asas e Ruina"
+36 "O Principe Cruel"
+37 "O Rei Perverso"
+38 "A Rainha do Nada"
+39 "Quarta Asa"
+40 "Chama de Ferro"
+41 "Eragon"
+42 "Eldest"
+43 "Brisingr"
+44 "Heranca"
+45 "A Hipotese do Amor"
+46 "Amor Teoricamente"
+47 "Teto para Dois"
+48 "Vermelho Branco e Sangue Azul"
+49 "Pessoas Normais"
+50 "Melhor do que nos Filmes"
+51 "Hoje Esta um Dia Perfeito"
+52 "Mil Beijos de Garoto"
+53 "O Verao que Mudou Minha Vida"
+54 "Sem Voce Nao e Verao"
+55 "Sempre Tera Verao"
+56 "Eleanor and Park"
+57 "Daisy Jones and The Six"
+58 "Os Sete Maridos de Evelyn Hugo"
+59 "Todo Esse Tempo"
+60 "Assim que Acaba"
+61 "Assim que Comeca"
+62 "Verity"
+63 "Novembro 9"
+64 "Todas as Suas Imperfeicoes"
+65 "Uma Segunda Chance"
+66 "A Biblioteca da Meia Noite"
+67 "A Vida Invisivel de Addie LaRue"
+68 "Lar da Srta Peregrine para Criancas Peculiares"
+69 "Cidade dos Fantasmas"
+70 "Cidade dos Ossos"
+71 "Cidade das Cinzas"
+72 "Cidade de Vidro"
+73 "Anjo Mecanico"
+74 "Principe Mecanico"
+75 "Percy Jackson e o Ladrao de Raios"
+76 "Mar de Monstros"
+77 "A Maldicao do Tita"
+78 "A Batalha do Labirinto"
+79 "O Ultimo Olimpiano"
+80 "Harry Potter e a Pedra Filosofal"
+81 "Harry Potter e a Camara Secreta"
+82 "Harry Potter e o Prisioneiro de Azkaban"
+83 "Harry Potter e o Calice de Fogo"
+84 "Harry Potter e a Ordem da Fenix"
+336
+0 1 98
+0 2 88
+1 0 93
+1 2 96
+1 3 86
+2 0 82
+2 1 91
+2 3 94
+2 4 84
+3 1 80
+3 2 89
+3 4 92
+3 5 82
+4 2 78
+4 3 87
+4 5 98
+4 6 80
+5 3 76
+5 4 93
+5 6 96
+5 7 88
+6 4 74
+6 5 91
+6 7 94
+6 8 86
+7 5 82
+7 6 89
+7 8 92
+7 9 84
+7 39 77
+8 6 80
+8 7 87
+8 9 98
+8 10 82
+8 36 79
+9 7 78
+9 8 93
+9 10 96
+9 11 80
+9 33 81
+10 8 76
+10 9 91
+10 11 94
+10 12 88
+10 30 83
+11 9 74
+11 10 89
+11 12 92
+11 13 86
+11 25 78
+12 10 82
+12 11 87
+12 13 98
+12 14 84
+12 23 80
+13 11 80
+13 12 93
+13 14 96
+13 20 82
+14 12 78
+14 13 91
+14 15 84
+15 16 97
+15 17 87
+16 15 92
+16 17 95
+16 18 85
+17 15 81
+17 16 90
+17 18 93
+17 19 83
+18 16 79
+18 17 88
+18 19 91
+18 20 81
+19 17 77
+19 18 86
+19 20 97
+19 21 79
+20 18 75
+20 19 92
+20 21 95
+20 22 87
+21 19 73
+21 20 90
+21 22 93
+21 23 85
+21 70 71
+22 20 81
+22 21 88
+22 23 91
+22 24 83
+22 68 73
+23 21 79
+23 22 86
+23 24 97
+23 25 81
+24 22 77
+24 23 92
+24 25 95
+24 26 79
+24 53 78
+25 23 75
+25 24 90
+25 26 93
+25 27 87
+26 24 73
+26 25 88
+26 27 91
+26 28 85
+27 25 81
+27 26 86
+27 28 97
+27 29 83
+27 50 80
+28 26 79
+28 27 92
+28 29 95
+28 48 82
+29 27 77
+29 28 90
+29 45 84
+30 31 96
+30 32 86
+31 30 91
+31 32 94
+31 33 84
+32 30 80
+32 31 89
+32 33 92
+32 34 82
+33 31 78
+33 32 87
+33 34 90
+33 35 80
+34 32 76
+34 33 85
+34 35 96
+34 36 78
+34 67 74
+35 33 74
+35 34 91
+35 36 94
+35 37 86
+35 69 72
+36 34 72
+36 35 89
+36 37 92
+36 38 84
+37 35 80
+37 36 87
+37 38 90
+37 39 82
+38 36 78
+38 37 85
+38 39 96
+38 40 80
+38 58 79
+39 37 76
+39 38 91
+39 40 94
+39 41 78
+40 38 74
+40 39 89
+40 41 92
+40 42 86
+40 52 81
+41 39 72
+41 40 87
+41 42 90
+41 43 84
+42 40 80
+42 41 85
+42 43 96
+42 44 82
+43 41 78
+43 42 91
+43 44 94
+43 49 83
+44 42 76
+44 43 89
+44 46 85
+45 46 95
+45 47 85
+46 45 90
+46 47 93
+46 48 83
+47 45 79
+47 46 88
+47 48 91
+47 49 81
+48 46 77
+48 47 86
+48 49 89
+48 50 79
+49 47 75
+49 48 84
+49 50 95
+49 51 77
+50 48 73
+50 49 90
+50 51 93
+50 52 85
+51 49 71
+51 50 88
+51 52 91
+51 53 83
+52 50 79
+52 51 86
+52 53 89
+52 54 81
+53 51 77
+53 52 84
+53 54 95
+53 55 79
+53 81 75
+54 52 75
+54 53 90
+54 55 93
+54 56 77
+54 80 76
+55 53 73
+55 54 88
+55 56 91
+55 57 85
+55 75 77
+56 54 71
+56 55 86
+56 57 89
+56 58 83
+56 67 78
+57 55 79
+57 56 84
+57 58 95
+57 59 81
+57 66 80
+58 56 77
+58 57 90
+58 59 93
+58 63 82
+59 57 75
+59 58 88
+59 60 84
+60 61 94
+60 62 84
+61 60 89
+61 62 92
+61 63 82
+62 60 78
+62 61 87
+62 63 90
+62 64 80
+63 61 76
+63 62 85
+63 64 88
+63 65 78
+64 62 74
+64 63 83
+64 65 94
+64 66 76
+65 63 72
+65 64 89
+65 66 92
+65 67 84
+66 64 70
+66 65 87
+66 67 90
+66 68 82
+67 65 78
+67 66 85
+67 68 88
+67 69 80
+68 66 76
+68 67 83
+68 69 94
+68 70 78
+69 67 74
+69 68 89
+69 70 92
+69 71 76
+70 68 72
+70 69 87
+70 71 90
+70 72 84
+70 84 77
+71 69 70
+71 70 85
+71 72 88
+71 73 82
+71 82 79
+72 70 78
+72 71 83
+72 73 94
+72 74 80
+72 81 81
+73 71 76
+73 72 89
+73 74 92
+73 80 83
+74 72 74
+74 73 87
+74 75 85
+75 76 93
+75 77 83
+76 75 88
+76 77 91
+76 78 81
+77 75 77
+77 76 86
+77 78 89
+77 79 79
+78 76 75
+78 77 84
+78 79 87
+78 80 77
+79 77 73
+79 78 82
+79 80 93
+79 81 75
+80 78 71
+80 79 88
+80 81 91
+80 82 83
+81 79 69
+81 80 86
+81 82 89
+81 83 81
+82 80 77
+82 81 84
+82 83 87
+82 84 79
+83 81 75
+83 82 82
+83 84 93
+84 82 73
+84 83 88

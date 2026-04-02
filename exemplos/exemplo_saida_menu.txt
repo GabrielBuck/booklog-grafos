@@ -1,0 +1,19 @@
+======================================================================
+BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS
+======================================================================
+Arquivo padrao: C:\caminho\para\booklog-grafos\grafo.txt
+
+a) Ler dados do arquivo grafo.txt
+b) Gravar dados no arquivo grafo.txt
+c) Inserir vertice
+d) Inserir aresta
+e) Remove vertice
+f) Remove aresta
+g) Mostrar conteudo do arquivo
+h) Mostrar grafo
+i) Apresentar a conexidade do grafo e o reduzido
+j) Encerrar a aplicacao
+k) Gerar cadeia de recomendacao de livros
+
+Escolha uma opcao:
+>

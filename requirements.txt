@@ -1,0 +1,2 @@
+# Nenhuma dependencia externa obrigatoria.
+# Projeto compativel com Python 3.
