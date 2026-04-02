@@ -91,9 +91,3 @@ O BookLog tambem dialoga com o ODS 10 ao propor um mecanismo simples e transpare
 
 O repositorio ja conta com uma base funcional para testes no terminal. O grafo inicial possui 85 vertices e 336 arestas, o menu esta operante e as funcionalidades principais do enunciado foram implementadas.
 
-## Observacoes para a entrega
-
-- Finalizar o relatorio no formato pedido pela disciplina.
-- Registrar os prints dos testes do menu.
-- Produzir a modelagem visual do grafo no Graph Online ou em ferramenta semelhante.
-- Publicar o repositorio em modo publico no GitHub.
