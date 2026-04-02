@@ -7,7 +7,8 @@ Integrantes:
 Arquivo: interface.py
 Descricao: Funcoes de apoio para entrada e saida no terminal.
 Historico de alteracoes:
-- 2026-04-01 | Codex | Criacao inicial da interface textual do projeto.
+- 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao inicial da interface textual.
+- 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final do menu e das mensagens exibidas.
 """
 
 from __future__ import annotations

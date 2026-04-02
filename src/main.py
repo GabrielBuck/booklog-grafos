@@ -7,7 +7,8 @@ Integrantes:
 Arquivo: main.py
 Descricao: Ponto de entrada da aplicacao de console do BookLog.
 Historico de alteracoes:
-- 2026-04-01 | Codex | Criacao inicial do menu executavel do projeto.
+- 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao inicial do menu executavel.
+- 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final do fluxo principal e das mensagens.
 """
 
 from __future__ import annotations

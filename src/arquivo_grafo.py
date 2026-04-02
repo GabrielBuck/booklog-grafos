@@ -7,7 +7,8 @@ Integrantes:
 Arquivo: arquivo_grafo.py
 Descricao: Leitura, gravacao e exibicao do arquivo grafo.txt.
 Historico de alteracoes:
-- 2026-04-01 | Codex | Criacao inicial das funcoes de persistencia do grafo.
+- 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao das funcoes de leitura e gravacao do grafo.
+- 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Ajustes finais de validacao e revisao de texto.
 """
 
 from __future__ import annotations
@@ -61,6 +62,9 @@ def ler_grafo_txt(caminho: str | Path) -> Grafo:
         origem, destino, peso = _interpretar_linha_aresta(linhas[indice])
         grafo.inserir_aresta(origem, destino, peso)
         indice += 1
+
+    if indice != len(linhas):
+        raise ValueError("O arquivo possui linhas excedentes apos a lista de arestas.")
 
     return grafo
 

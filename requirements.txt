@@ -1,2 +1,2 @@
-# Nenhuma dependencia externa obrigatoria.
-# Projeto compativel com Python 3.
+# Projeto sem dependencias externas obrigatorias.
+# Recomendado: Python 3.11 ou superior.

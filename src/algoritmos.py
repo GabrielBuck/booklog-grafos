@@ -7,7 +7,8 @@ Integrantes:
 Arquivo: algoritmos.py
 Descricao: Algoritmos de busca, conexidade, componentes e recomendacao.
 Historico de alteracoes:
-- 2026-04-01 | Codex | Criacao inicial dos algoritmos principais do projeto.
+- 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Implementacao inicial dos algoritmos principais.
+- 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final de texto e consistencia das funcoes.
 """
 
 from __future__ import annotations

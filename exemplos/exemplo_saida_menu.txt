@@ -1,7 +1,7 @@
 ======================================================================
 BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS
 ======================================================================
-Arquivo padrao: C:\caminho\para\booklog-grafos\grafo.txt
+Arquivo padrao: C:\Users\usuario\Documents\GitHub\booklog-grafos\grafo.txt
 
 a) Ler dados do arquivo grafo.txt
 b) Gravar dados no arquivo grafo.txt

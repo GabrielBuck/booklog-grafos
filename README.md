@@ -10,26 +10,26 @@ Universidade Presbiteriana Mackenzie
 - Gabriel Nottoli Buck - RA 10425384
 - Julia Andrade - RA 10427828
 
-## Visao geral do projeto
+## Visao geral
 
-O BookLog e um projeto academico que modela um sistema de recomendacao de livros por meio de grafos direcionados ponderados. A proposta parte da ideia de consumo continuo de conteudo, semelhante a feeds infinitos, em que cada interacao conduz o usuario para uma nova sugestao. No contexto do projeto, essa logica foi adaptada para o dominio literario, permitindo representar livros e recomendacoes de forma estruturada e analisavel.
+O BookLog modela recomendacoes de livros por meio de um grafo direcionado com pesos nas arestas. A ideia central e representar o caminho de leitura que costuma surgir em comunidades leitoras: quem termina um livro tende a buscar outro por afinidade de genero, continuidade de serie, estilo narrativo ou popularidade entre leitores.
 
-A aplicacao foi desenvolvida para execucao em terminal, com foco em clareza, legibilidade e aderencia ao enunciado da disciplina. Alem da manipulacao do grafo em memoria, o sistema tambem permite persistir os dados em arquivo texto e aplicar analises de conexidade e recomendacao encadeada.
+A aplicacao foi feita para rodar no terminal e segue a estrutura pedida na disciplina. Alem de ler e gravar o arquivo do grafo, o programa permite alterar vertices e arestas, exibir a lista de adjacencia, analisar a conexidade do digrafo e gerar uma cadeia de recomendacao a partir de um livro inicial.
 
 ## Problema abordado
 
-Leitores geralmente escolhem novas obras com base em afinidade de genero, continuacao de series, interesse tematico, influencias de comunidades leitoras e similaridade percebida entre livros. Essas relacoes nem sempre sao simetricas: um livro pode sugerir naturalmente a leitura de outro, sem que o caminho inverso tenha a mesma forca.
+Na pratica, recomendacoes de leitura nao acontecem de forma aleatoria. Elas costumam surgir de relacoes entre obras: livros da mesma serie, universos parecidos, temas proximos ou titulos frequentemente associados por leitores. O BookLog traduz esse comportamento para um grafo, em que cada relacao de recomendacao aponta de um livro para outro com uma intensidade associada.
 
-O projeto busca representar esse comportamento como um grafo, no qual recomendacoes entre livros sao modeladas como relacoes direcionadas com pesos. A partir dessa estrutura, o BookLog consegue armazenar uma base literaria coerente e produzir cadeias de recomendacao, mostrando como a teoria dos grafos pode ser aplicada a um problema real de descoberta de leitura.
+Com isso, o projeto transforma um problema cotidiano em uma estrutura formal que pode ser armazenada, manipulada e analisada com conceitos de Teoria dos Grafos.
 
 ## Modelagem em grafo
 
-- Vertices: representam livros do acervo modelado.
-- Arestas direcionadas: representam recomendacoes entre livros.
-- Pesos: representam a forca da recomendacao em uma escala de 1 a 100.
-- Tipo do grafo: tipo 6, isto e, grafo orientado com peso na aresta.
+- Vertices: livros.
+- Arestas direcionadas: recomendacoes entre livros.
+- Pesos: forca da recomendacao, em escala de 1 a 100.
+- Tipo do grafo: tipo 6, ou seja, grafo orientado com peso na aresta.
 
-Cada vertice possui identificador numerico e titulo do livro. Cada aresta registra origem, destino e peso. A implementacao utiliza lista de adjacencia com dicionarios, o que favorece simplicidade, legibilidade e manipulacao direta dos dados durante a execucao da aplicacao.
+Cada vertice guarda um identificador numerico e o titulo do livro. Cada aresta registra origem, destino e peso. A implementacao usa lista de adjacencia com dicionarios, o que deixa a manipulacao do grafo simples e adequada ao porte do trabalho.
 
 ## Funcionalidades implementadas
 
@@ -47,50 +47,53 @@ Cada vertice possui identificador numerico e titulo do livro. Cada aresta regist
 
 ## Estrutura do repositorio
 
-- `README.md`: apresentacao geral do projeto, modelagem, execucao e observacoes de entrega.
-- `grafo.txt`: base inicial do grafo no formato exigido pela disciplina.
-- `requirements.txt`: arquivo simples de referencia, sem dependencias externas obrigatorias.
-- `src/`: codigo-fonte principal da aplicacao.
-- `src/main.py`: ponto de entrada e integracao do menu.
-- `src/grafo.py`: classe do grafo com vertices e lista de adjacencia.
+- `grafo.txt`: base inicial do grafo no formato exigido pelo enunciado.
+- `src/`: codigo-fonte da aplicacao.
+- `src/main.py`: menu principal e integracao das funcoes.
+- `src/grafo.py`: estrutura do grafo e operacoes sobre vertices e arestas.
 - `src/arquivo_grafo.py`: leitura, gravacao e exibicao do arquivo `grafo.txt`.
-- `src/algoritmos.py`: algoritmos de busca, conexidade, componentes fortemente conexas, grafo reduzido e cadeia de recomendacao.
-- `src/interface.py`: organizacao das mensagens e entradas do terminal.
-- `docs/`: documentacao de apoio para entrega, relatorio e testes.
-- `exemplos/`: exemplo textual da aparencia do menu no terminal.
+- `src/algoritmos.py`: conexidade, componentes fortemente conexas, grafo reduzido e cadeia de recomendacao.
+- `src/interface.py`: apresentacao do menu e funcoes auxiliares de entrada e saida.
+- `docs/`: materiais de apoio para entrega, relatorio e testes.
+- `exemplos/`: exemplo textual da saida do menu.
 
 ## Como executar
 
-1. Abrir um terminal na raiz do projeto.
-2. Executar o comando:
+1. Abrir o terminal na raiz do repositorio.
+2. Executar:
 
 ```bash
 python src/main.py
 ```
 
-Caso o comando `python` nao esteja disponivel no ambiente, deve-se utilizar o executavel equivalente do Python 3 configurado na maquina.
+Se o comando `python` nao estiver disponivel, basta usar o executavel equivalente do Python 3 instalado na maquina.
 
 ## Exemplo de uso
 
-Ao iniciar a aplicacao, o usuario visualiza um menu textual com as opcoes de manipulacao do grafo. O fluxo mais comum consiste em carregar o arquivo `grafo.txt`, visualizar a lista de adjacencia, consultar a conexidade do grafo e, por fim, gerar uma cadeia de recomendacao a partir do id de um livro inicial e de uma quantidade maxima de recomendacoes desejada.
+Um uso comum da aplicacao e:
+
+1. Ler o arquivo `grafo.txt`.
+2. Mostrar o grafo em lista de adjacencia.
+3. Consultar a conexidade e o grafo reduzido.
+4. Informar o id de um livro inicial e a quantidade maxima de recomendacoes para gerar a cadeia.
 
 ## ODS contemplados
 
 ### ODS 4 - Educacao de Qualidade
 
-O BookLog se relaciona com o ODS 4 ao incentivar o acesso orientado a leitura e a descoberta de novas obras. Ao estruturar recomendacoes de forma compreensivel e navegavel, o projeto contribui para a ampliacao de repertorio literario e para o uso da tecnologia como apoio a experiencias educacionais e culturais baseadas em livros.
+O projeto se relaciona com o ODS 4 por incentivar a descoberta de novas leituras e organizar recomendacoes de forma clara. Mesmo sendo um trabalho academico, a ideia pode ser aplicada em contextos de apoio a leitura, ampliando o contato com obras de diferentes estilos e series.
 
 ### ODS 10 - Reducao das Desigualdades
 
-O projeto tambem dialoga com o ODS 10 ao propor uma forma simples e transparente de organizacao de recomendacoes, reduzindo barreiras de acesso a sugestoes de leitura por afinidade. Em um contexto mais amplo, a modelagem pode servir de base para sistemas que promovam descoberta mais democratica de obras, sem depender exclusivamente de curadorias opacas ou de alto custo.
+O BookLog tambem dialoga com o ODS 10 ao propor um mecanismo simples e transparente de recomendacao. Em vez de depender apenas de listas fechadas ou curadorias pouco visiveis, o grafo torna explicitas as relacoes entre livros e pode servir de base para indicacoes mais acessiveis.
 
-## Situacao atual do projeto
+## Situacao atual
 
-O projeto ja possui uma base funcional completa para manipulacao do grafo, leitura e gravacao de arquivo, exibicao em terminal, analise de conexidade e geracao de cadeia de recomendacao. Essa estrutura permite executar testes, produzir prints para o relatorio e evoluir o sistema com refinamentos finais de apresentacao e documentacao.
+O repositorio ja conta com uma base funcional para testes no terminal. O grafo inicial possui 85 vertices e 336 arestas, o menu esta operante e as funcionalidades principais do enunciado foram implementadas.
 
 ## Observacoes para a entrega
 
-- Elaborar e revisar o relatorio final no template da disciplina.
-- Registrar prints de testes das opcoes do menu.
-- Produzir a modelagem visual do grafo no Graph Online ou em ferramenta similar.
-- Publicar o repositorio em um GitHub publico, conforme exigencia do enunciado.
+- Finalizar o relatorio no formato pedido pela disciplina.
+- Registrar os prints dos testes do menu.
+- Produzir a modelagem visual do grafo no Graph Online ou em ferramenta semelhante.
+- Publicar o repositorio em modo publico no GitHub.

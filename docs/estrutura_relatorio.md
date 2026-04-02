@@ -4,23 +4,19 @@
 
 - Universidade Presbiteriana Mackenzie
 - Disciplina: Teoria dos Grafos - Turma 6G
-- Titulo provisorio: BookLog - Recomendacao de Livros com Grafos
+- Titulo: BookLog - Sistema de Recomendacao de Livros por Grafos
 - Integrantes:
   - Gabriel Nottoli Buck - RA 10425384
   - Julia Andrade - RA 10427828
-- Data de entrega
+- Entrega: 02/04/2026
 
 ## 1. Introducao
 
-Texto-base:
-
-> Este relatorio apresenta o projeto BookLog, desenvolvido na disciplina de Teoria dos Grafos, com o objetivo de modelar um problema real de recomendacao de livros a partir de um grafo direcionado e ponderado. A proposta busca representar relacoes de afinidade entre obras populares e disponibilizar uma aplicacao de console capaz de ler, gravar, exibir e analisar o grafo construido.
+Apresentar o tema do trabalho, a disciplina e a ideia geral do BookLog. Vale explicar logo no inicio que a aplicacao usa um grafo direcionado com pesos para representar recomendacoes de livros e que o foco do trabalho e mostrar como esse tipo de estrutura pode modelar um problema real.
 
 ## 2. Descricao detalhada do problema
 
-Texto-base:
-
-> O problema escolhido pelo grupo consiste em recomendar livros de forma encadeada, simulando o comportamento de leitores que partem de uma obra conhecida e seguem para novas leituras com base em afinidades de genero, serie, tematica, popularidade e comunidade leitora. O desafio e representar essas recomendacoes como relacoes direcionadas, preservando a intensidade de cada sugestao.
+Descrever como leitores costumam escolher novas obras a partir de afinidade de genero, continuacao de serie, temas parecidos e influencia de comunidades leitoras. O texto desta secao deve mostrar por que esse comportamento pode ser transformado em vertices, arestas e pesos.
 
 Sugestoes de subsecoes:
 
@@ -31,9 +27,13 @@ Sugestoes de subsecoes:
 
 ## 3. Modelagem do grafo
 
-Texto-base:
+Explicar de forma objetiva como o problema foi modelado:
 
-> No BookLog, cada livro foi modelado como um vertice identificado por um id numerico e por um titulo textual. As recomendacoes entre livros foram modeladas como arestas direcionadas, nas quais o sentido indica a sugestao de leitura e o peso representa a intensidade dessa recomendacao.
+- cada livro corresponde a um vertice;
+- cada recomendacao corresponde a uma aresta direcionada;
+- o peso da aresta indica a intensidade da recomendacao;
+- o arquivo `grafo.txt` segue o formato pedido no enunciado;
+- a implementacao usa lista de adjacencia.
 
 Subsecoes sugeridas:
 
@@ -46,9 +46,7 @@ Subsecoes sugeridas:
 
 ## 4. ODS contemplados e justificativa
 
-Texto-base:
-
-> O projeto dialoga com o ODS 4, por incentivar o acesso orientado a leitura e a descoberta de obras, e com o ODS 10, por servir como base para recomendacoes mais transparentes e acessiveis, reduzindo barreiras para localizar leituras por afinidade.
+Indicar os ODS escolhidos e justificar de forma curta, sem exagero. Neste trabalho, os mais coerentes sao o ODS 4, por incentivar o acesso orientado a leitura, e o ODS 10, pela ideia de tornar a descoberta de obras mais clara e acessivel.
 
 Subsecoes sugeridas:
 
@@ -68,9 +66,7 @@ Itens sugeridos:
 
 ## 6. Testes
 
-Texto-base:
-
-> A validacao do sistema foi realizada por meio de testes manuais no terminal, cobrindo todas as opcoes do menu, inclusive a leitura e gravacao do arquivo, a manipulacao de vertices e arestas, a exibicao do grafo, a analise de conexidade e a geracao da cadeia de recomendacao.
+Descrever os testes manuais executados no terminal, sempre relacionando cada cenario a uma opcao do menu. Aqui entram os prints, os resultados observados e eventuais erros tratados durante a implementacao.
 
 Subsecoes sugeridas:
 
@@ -81,11 +77,9 @@ Subsecoes sugeridas:
 
 ## 7. Conclusao
 
-Texto-base:
-
-> O BookLog demonstrou que um sistema simples de recomendacao de livros pode ser modelado e analisado com grafos direcionados ponderados, permitindo nao apenas a representacao dos dados, mas tambem a exploracao de propriedades estruturais do grafo e de cadeias de recomendacao.
+Retomar o problema, resumir a modelagem adotada e comentar brevemente o que foi entregue: leitura e gravacao do grafo, manipulacao pelo menu, analise de conexidade e cadeia de recomendacao.
 
 ## Apendice
 
-- Link do repositorio GitHub publico
-- Link para video ou apresentacao, quando existir
+- Incluir o link do repositorio GitHub publico.
+- Se houver material complementar, incluir tambem o link da apresentacao ou do video.
