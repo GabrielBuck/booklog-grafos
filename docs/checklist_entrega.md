@@ -5,7 +5,7 @@
 - [x] Tema definido: recomendacao de livros por grafos
 - [x] Aplicacao de console em Python
 - [x] Estrutura por lista de adjacencia
-- [x] `grafo.txt` no formato exigido pelo professor
+- [x] `grafo.txt`
 - [x] Grafo tipo 6 (orientado com peso na aresta)
 - [x] Base inicial com mais de 80 vertices
 - [x] Base inicial com mais de 220 arestas
