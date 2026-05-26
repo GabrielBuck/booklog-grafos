@@ -1,0 +1,24 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BookLog - Sistema de Recomendação de Livros por Grafos">
+  <rect width="1200" height="300" fill="#f5f7f8"/>
+  <rect x="64" y="58" width="118" height="174" rx="12" fill="#17324d"/>
+  <rect x="190" y="58" width="118" height="174" rx="12" fill="#2f5d62"/>
+  <path d="M123 58v174M249 58v174" stroke="#f5f7f8" stroke-width="6" opacity=".65"/>
+  <g stroke="#8a3342" stroke-width="6" stroke-linecap="round">
+    <path d="M120 74 190 36 268 74"/>
+    <path d="M120 218 190 264 268 218"/>
+    <path d="M190 36v228"/>
+    <path d="M120 74 120 218"/>
+    <path d="M268 74 268 218"/>
+  </g>
+  <g fill="#8a3342">
+    <circle cx="120" cy="74" r="11"/>
+    <circle cx="190" cy="36" r="11"/>
+    <circle cx="268" cy="74" r="11"/>
+    <circle cx="120" cy="218" r="11"/>
+    <circle cx="190" cy="264" r="11"/>
+    <circle cx="268" cy="218" r="11"/>
+  </g>
+  <text x="370" y="128" font-family="Georgia, serif" font-size="64" font-weight="700" fill="#17324d">BookLog</text>
+  <text x="372" y="176" font-family="Arial, sans-serif" font-size="30" fill="#2f3a3f">Sistema de Recomendação de Livros por Grafos</text>
+  <text x="372" y="220" font-family="Arial, sans-serif" font-size="22" fill="#5d686d">Teoria dos Grafos - Turma 6G</text>
+</svg>

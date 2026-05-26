@@ -1,4 +1,4 @@
-# Modelagem do problema - BookLog
+# Modelagem - BookLog
 
 ## Visao geral
 

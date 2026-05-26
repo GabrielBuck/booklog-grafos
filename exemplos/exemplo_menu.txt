@@ -1,5 +1,5 @@
 ======================================================================
-BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS
+BOOKLOG - SISTEMA DE RECOMENDAÇÃO DE LIVROS POR GRAFOS
 ======================================================================
 Arquivo padrao: C:\Users\usuario\Documents\GitHub\booklog-grafos\grafo.txt
 
@@ -13,7 +13,12 @@ g) Mostrar conteudo do arquivo
 h) Mostrar grafo
 i) Apresentar a conexidade do grafo e o reduzido
 j) Encerrar a aplicacao
-k) Gerar cadeia de recomendacao de livros
+k) Gerar cadeia de recomendacao
+l) Analisar graus dos vertices
+m) Aplicar coloracao gulosa
+n) Verificar propriedades eulerianas
+o) Investigar caminho hamiltoniano
+p) Gerar resumo das analises do grafo
 
 Escolha uma opcao:
 >

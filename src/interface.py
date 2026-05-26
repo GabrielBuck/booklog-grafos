@@ -6,9 +6,10 @@ Integrantes:
 - Julia Andrade - RA 10427828
 Arquivo: interface.py
 Descricao: Funcoes de apoio para entrada e saida no terminal.
-Historico de alteracoes:
+Historico:
 - 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao inicial da interface textual.
 - 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final do menu e das mensagens exibidas.
+- 2026-05-25 | Gabriel Nottoli Buck e Julia Andrade | Revisao final para a Parte 3.
 """
 
 from __future__ import annotations
@@ -18,7 +19,7 @@ def exibir_titulo() -> str:
     return "\n".join(
         [
             "=" * 70,
-            "BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS",
+            "BOOKLOG - SISTEMA DE RECOMENDAÇÃO DE LIVROS POR GRAFOS",
             "=" * 70,
         ]
     )
@@ -40,7 +41,12 @@ def exibir_menu(caminho_grafo: str) -> str:
             "h) Mostrar grafo",
             "i) Apresentar a conexidade do grafo e o reduzido",
             "j) Encerrar a aplicacao",
-            "k) Gerar cadeia de recomendacao de livros",
+            "k) Gerar cadeia de recomendacao",
+            "l) Analisar graus dos vertices",
+            "m) Aplicar coloracao gulosa",
+            "n) Verificar propriedades eulerianas",
+            "o) Investigar caminho hamiltoniano",
+            "p) Gerar resumo das analises do grafo",
             "",
             "Escolha uma opcao:",
         ]

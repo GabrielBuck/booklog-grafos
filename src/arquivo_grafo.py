@@ -6,9 +6,10 @@ Integrantes:
 - Julia Andrade - RA 10427828
 Arquivo: arquivo_grafo.py
 Descricao: Leitura, gravacao e exibicao do arquivo grafo.txt.
-Historico de alteracoes:
+Historico:
 - 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao das funcoes de leitura e gravacao do grafo.
 - 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Ajustes finais de validacao e revisao de texto.
+- 2026-05-25 | Gabriel Nottoli Buck e Julia Andrade | Revisao final para a Parte 3.
 """
 
 from __future__ import annotations

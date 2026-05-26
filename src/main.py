@@ -6,9 +6,10 @@ Integrantes:
 - Julia Andrade - RA 10427828
 Arquivo: main.py
 Descricao: Ponto de entrada da aplicacao de console do BookLog.
-Historico de alteracoes:
+Historico:
 - 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Criacao inicial do menu executavel.
 - 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final do fluxo principal e das mensagens.
+- 2026-05-25 | Gabriel Nottoli Buck e Julia Andrade | Revisao final para a Parte 3.
 """
 
 from __future__ import annotations
@@ -18,6 +19,13 @@ from algoritmos import (
     componentes_fortemente_conexas,
     gerar_cadeia_recomendacao,
     grafo_reduzido_textual,
+)
+from analises import (
+    formatar_analise_graus,
+    formatar_coloracao,
+    formatar_euleriano,
+    formatar_hamiltoniano,
+    gerar_resumo_analises,
 )
 from arquivo_grafo import caminho_padrao_grafo, gravar_grafo_txt, ler_grafo_txt, mostrar_conteudo_arquivo
 from grafo import Grafo
@@ -112,6 +120,21 @@ def main() -> None:
                         )
                 linhas.append(f'Encerramento: {resultado["motivo_encerramento"]}')
                 exibir_bloco("Cadeia de recomendacao", "\n".join(linhas))
+
+            elif opcao == "l":
+                exibir_bloco("Analise de graus", formatar_analise_graus(grafo))
+
+            elif opcao == "m":
+                exibir_bloco("Coloracao gulosa", formatar_coloracao(grafo))
+
+            elif opcao == "n":
+                exibir_bloco("Propriedades eulerianas", formatar_euleriano(grafo))
+
+            elif opcao == "o":
+                exibir_bloco("Investigacao hamiltoniana", formatar_hamiltoniano(grafo))
+
+            elif opcao == "p":
+                exibir_bloco("Resumo das analises", gerar_resumo_analises(grafo))
 
             else:
                 exibir_mensagem("Opcao invalida. Tente novamente.")

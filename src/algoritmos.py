@@ -6,9 +6,10 @@ Integrantes:
 - Julia Andrade - RA 10427828
 Arquivo: algoritmos.py
 Descricao: Algoritmos de busca, conexidade, componentes e recomendacao.
-Historico de alteracoes:
+Historico:
 - 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Implementacao inicial dos algoritmos principais.
 - 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final de texto e consistencia das funcoes.
+- 2026-05-25 | Gabriel Nottoli Buck e Julia Andrade | Revisao final para a Parte 3.
 """
 
 from __future__ import annotations

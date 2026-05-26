@@ -7,8 +7,8 @@
 - [x] Estrutura por lista de adjacencia
 - [x] `grafo.txt`
 - [x] Grafo tipo 6 (orientado com peso na aresta)
-- [x] Base inicial com mais de 80 vertices
-- [x] Base inicial com mais de 220 arestas
+- [x] Base inicial com 85 vertices
+- [x] Base inicial com 336 arestas
 - [x] Leitura e gravacao do arquivo
 - [x] Insercao e remocao de vertices
 - [x] Insercao e remocao de arestas
@@ -17,8 +17,22 @@
 - [x] Classificacao de conexidade C3, C2, C1 e C0
 - [x] Calculo de componentes fortemente conexas
 - [x] Grafo reduzido em formato textual
-- [x] Funcionalidade extra de cadeia de recomendacao
+- [x] Cadeia de recomendacao
+- [x] Analise de graus
+- [x] Coloracao gulosa
+- [x] Verificacao de propriedades eulerianas
+- [x] Investigacao hamiltoniana heuristica
+- [x] Resumo das analises do grafo
+- [x] Script de validacao do projeto
+- [x] Script para gerar arquivo de resultados
 - [x] README com modelagem, execucao e ODS
 - [x] Documentacao basica em `docs/`
 - [x] Exemplo de saida de menu em `exemplos/`
 - [x] Cabecalho nos arquivos-fonte
+
+## Pontos externos ao codigo
+
+- Conferir se o repositorio esta publico no GitHub.
+- Gerar ou atualizar a imagem do grafo no Graph Online.
+- Separar prints das opcoes do menu para o relatorio.
+- Gravar o video de apresentacao conforme orientacao da disciplina.

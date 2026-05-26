@@ -1,0 +1,9 @@
+Cadeia de recomendacao
+----------------------
+Livro inicial: 0 "Jogos Vorazes"
+1. 0 "Jogos Vorazes" -> 1 "Em Chamas" [peso 98]
+2. 1 "Em Chamas" -> 2 "A Esperanca" [peso 96]
+3. 2 "A Esperanca" -> 3 "A Cantiga dos Passaros e das Serpentes" [peso 94]
+4. 3 "A Cantiga dos Passaros e das Serpentes" -> 4 "Divergente" [peso 92]
+5. 4 "Divergente" -> 5 "Insurgente" [peso 98]
+Encerramento: Limite maximo atingido.

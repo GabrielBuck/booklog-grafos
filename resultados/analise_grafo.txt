@@ -1,0 +1,193 @@
+RESUMO DAS ANALISES DO GRAFO
+
+Tipo do grafo: 6 (orientado com peso na aresta)
+Quantidade de vertices: 85
+Quantidade de arestas: 336
+Conexidade: C1 - Grafo fracamente conexo, mas nao unilateralmente conexo (C1).
+Componentes fortemente conexas: 6
+Maior grau de saida: 7 "Quatro" (5)
+Maior grau de entrada: 67 "A Vida Invisivel de Addie LaRue" (6)
+Cores usadas na coloracao gulosa: 5
+Circuito euleriano: nao
+Percurso euleriano aberto: nao
+Maior caminho da investigacao hamiltoniana: 63 vertices
+
+======================================================================
+
+ANALISE DE GRAUS
+
+Quantidade de vertices: 85
+Quantidade de arestas: 336
+Media de grau de saida: 3.95
+Media de grau de entrada: 3.95
+
+Maior grau de saida:
+7 "Quatro" - grau 5
+
+Maior grau de entrada:
+67 "A Vida Invisivel de Addie LaRue" - grau 6
+
+Maior grau total:
+53 "O Verao que Mudou Minha Vida" - grau 10
+
+Top 10 vertices por grau total:
+1. 53 "O Verao que Mudou Minha Vida" - entrada 5, saida 5, total 10
+2. 70 "Cidade dos Ossos" - entrada 5, saida 5, total 10
+3. 67 "A Vida Invisivel de Addie LaRue" - entrada 6, saida 4, total 10
+4. 80 "Harry Potter e a Pedra Filosofal" - entrada 6, saida 4, total 10
+5. 81 "Harry Potter e a Camara Secreta" - entrada 6, saida 4, total 10
+6. 7 "Quatro" - entrada 4, saida 5, total 9
+7. 8 "Maze Runner" - entrada 4, saida 5, total 9
+8. 9 "Prova de Fogo" - entrada 4, saida 5, total 9
+9. 10 "Cura Mortal" - entrada 4, saida 5, total 9
+10. 11 "Ordem de Exterminio" - entrada 4, saida 5, total 9
+
+======================================================================
+
+COLORACAO GULOSA
+
+Aplicada sobre o grafo subjacente nao orientado.
+Cores utilizadas: 5
+Validacao: nenhuma inconsistencia encontrada.
+
+Cor 1:
+2 "A Esperanca"
+7 "Quatro"
+10 "Cura Mortal"
+14 "Champion"
+17 "A Escolha"
+20 "Caraval"
+23 "Six of Crows"
+27 "Ruina e Ascensao"
+33 "Corte de Espinhos e Rosas"
+36 "O Principe Cruel"
+40 "Chama de Ferro"
+43 "Brisingr"
+45 "A Hipotese do Amor"
+48 "Vermelho Branco e Sangue Azul"
+53 "O Verao que Mudou Minha Vida"
+57 "Daisy Jones and The Six"
+60 "Assim que Acaba"
+63 "Novembro 9"
+67 "A Vida Invisivel de Addie LaRue"
+70 "Cidade dos Ossos"
+75 "Percy Jackson e o Ladrao de Raios"
+80 "Harry Potter e a Pedra Filosofal"
+83 "Harry Potter e o Calice de Fogo"
+
+Cor 2:
+0 "Jogos Vorazes"
+3 "A Cantiga dos Passaros e das Serpentes"
+8 "Maze Runner"
+11 "Ordem de Exterminio"
+15 "A Selecao"
+18 "A Herdeira"
+21 "Lendario"
+24 "Crooked Kingdom"
+28 "Trono de Vidro"
+30 "Herdeira do Fogo"
+34 "Corte de Nevoa e Furia"
+38 "A Rainha do Nada"
+41 "Eragon"
+46 "Amor Teoricamente"
+49 "Pessoas Normais"
+52 "Mil Beijos de Garoto"
+55 "Sempre Tera Verao"
+59 "Todo Esse Tempo"
+62 "Verity"
+66 "A Biblioteca da Meia Noite"
+69 "Cidade dos Fantasmas"
+73 "Anjo Mecanico"
+77 "A Maldicao do Tita"
+81 "Harry Potter e a Camara Secreta"
+84 "Harry Potter e a Ordem da Fenix"
+
+Cor 3:
+1 "Em Chamas"
+4 "Divergente"
+9 "Prova de Fogo"
+12 "Legend"
+16 "A Elite"
+19 "A Coroa"
+22 "Finale"
+25 "Sombra e Ossos"
+29 "Coroa da Meia Noite"
+32 "Imperio de Tempestades"
+35 "Corte de Asas e Ruina"
+39 "Quarta Asa"
+42 "Eldest"
+47 "Teto para Dois"
+50 "Melhor do que nos Filmes"
+54 "Sem Voce Nao e Verao"
+58 "Os Sete Maridos de Evelyn Hugo"
+61 "Assim que Comeca"
+64 "Todas as Suas Imperfeicoes"
+71 "Cidade das Cinzas"
+74 "Principe Mecanico"
+78 "A Batalha do Labirinto"
+
+Cor 4:
+5 "Insurgente"
+13 "Prodigy"
+26 "Sol e Tormenta"
+31 "Rainha das Sombras"
+37 "O Rei Perverso"
+44 "Heranca"
+51 "Hoje Esta um Dia Perfeito"
+56 "Eleanor and Park"
+65 "Uma Segunda Chance"
+68 "Lar da Srta Peregrine para Criancas Peculiares"
+72 "Cidade de Vidro"
+76 "Mar de Monstros"
+79 "O Ultimo Olimpiano"
+82 "Harry Potter e o Prisioneiro de Azkaban"
+
+Cor 5:
+6 "Convergente"
+
+======================================================================
+
+PROPRIEDADES EULERIANAS
+
+Vertices relevantes na mesma componente fraca: sim
+Circuito euleriano: nao
+Percurso euleriano aberto: nao
+Motivo: existem vertices com diferenca entre grau de entrada e grau de saida.
+
+Vertices desequilibrados:
+67 "A Vida Invisivel de Addie LaRue" - entrada 6, saida 4, diferenca -2
+75 "Percy Jackson e o Ladrao de Raios" - entrada 4, saida 2, diferenca -2
+80 "Harry Potter e a Pedra Filosofal" - entrada 6, saida 4, diferenca -2
+81 "Harry Potter e a Camara Secreta" - entrada 6, saida 4, diferenca -2
+7 "Quatro" - entrada 4, saida 5, diferenca 1
+8 "Maze Runner" - entrada 4, saida 5, diferenca 1
+9 "Prova de Fogo" - entrada 4, saida 5, diferenca 1
+10 "Cura Mortal" - entrada 4, saida 5, diferenca 1
+11 "Ordem de Exterminio" - entrada 4, saida 5, diferenca 1
+12 "Legend" - entrada 4, saida 5, diferenca 1
+13 "Prodigy" - entrada 3, saida 4, diferenca 1
+14 "Champion" - entrada 2, saida 3, diferenca 1
+15 "A Selecao" - entrada 3, saida 2, diferenca -1
+20 "Caraval" - entrada 5, saida 4, diferenca -1
+21 "Lendario" - entrada 4, saida 5, diferenca 1
+22 "Finale" - entrada 4, saida 5, diferenca 1
+23 "Six of Crows" - entrada 5, saida 4, diferenca -1
+24 "Crooked Kingdom" - entrada 4, saida 5, diferenca 1
+25 "Sombra e Ossos" - entrada 5, saida 4, diferenca -1
+27 "Ruina e Ascensao" - entrada 4, saida 5, diferenca 1
+... 34 vertices omitidos.
+
+======================================================================
+
+INVESTIGACAO HAMILTONIANA
+
+Metodo: busca gulosa por maior peso em vertices ainda nao visitados.
+Tentativas realizadas: 10
+Resultado: nao foi encontrado caminho hamiltoniano pela heuristica.
+Maior caminho encontrado: 63 vertices.
+Vertice inicial usado: 7 "Quatro"
+
+Trecho do caminho encontrado:
+7 "Quatro" -> 8 "Maze Runner" -> 9 "Prova de Fogo" -> 10 "Cura Mortal" -> 11 "Ordem de Exterminio" -> 12 "Legend" -> 13 "Prodigy" -> 14 "Champion" -> 15 "A Selecao" -> 16 "A Elite" -> 17 "A Escolha" -> 18 "A Herdeira" -> 19 "A Coroa" -> 20 "Caraval" -> 21 "Lendario" -> 22 "Finale" -> 23 "Six of Crows" -> 24 "Crooked Kingdom" -> 25 "Sombra e Ossos" -> 26 "Sol e Tormenta" -> ... (43 vertices restantes)
+
+Observacao: o resultado e uma investigacao heuristica, nao uma prova matematica de inexistencia.

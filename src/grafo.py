@@ -6,9 +6,10 @@ Integrantes:
 - Julia Andrade - RA 10427828
 Arquivo: grafo.py
 Descricao: Classe Grafo com vertices e arestas em lista de adjacencia.
-Historico de alteracoes:
+Historico:
 - 2026-04-01 | Gabriel Nottoli Buck e Julia Andrade | Estrutura inicial do grafo e operacoes principais.
 - 2026-04-02 | Gabriel Nottoli Buck e Julia Andrade | Revisao final de texto e consistencia do arquivo.
+- 2026-05-25 | Gabriel Nottoli Buck e Julia Andrade | Revisao final para a Parte 3.
 """
 
 from __future__ import annotations

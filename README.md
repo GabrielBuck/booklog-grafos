@@ -1,93 +1,134 @@
-# BookLog - Sistema de Recomendacao de Livros por Grafos
+![BookLog - Sistema de Recomendação de Livros por Grafos](assets/booklog-banner.svg)
 
-## Disciplina
+# BookLog - Sistema de Recomendação de Livros por Grafos
 
-Teoria dos Grafos - Turma 6G  
-Universidade Presbiteriana Mackenzie
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-17324d)
+![Teoria dos Grafos](https://img.shields.io/badge/Teoria%20dos%20Grafos-6G-2f5d62)
+![Grafo Tipo 6](https://img.shields.io/badge/Grafo-Tipo%206-8a3342)
+![Vértices](https://img.shields.io/badge/85-v%C3%A9rtices-56616a)
+![Arestas](https://img.shields.io/badge/336-arestas-56616a)
+![Status](https://img.shields.io/badge/Status-Parte%203%20finalizada-2f5d62)
 
-## Integrantes
+## Informações acadêmicas
 
-- Gabriel Nottoli Buck - RA 10425384
-- Julia Andrade - RA 10427828
+- Disciplina: Teoria dos Grafos - Turma 6G
+- Instituição: Universidade Presbiteriana Mackenzie
+- Professor: Prof. Dr. Ivan Carlos Alcântara de Oliveira
+- Integrantes:
+  - Gabriel Nottoli Buck - RA 10425384
+  - Julia Andrade - RA 10427828
 
-## Visao geral
+## Descrição
 
-O BookLog modela recomendacoes de livros por meio de um grafo direcionado com pesos nas arestas. A ideia central e representar o caminho de leitura que costuma surgir em comunidades leitoras: quem termina um livro tende a buscar outro por afinidade de genero, continuidade de serie, estilo narrativo ou popularidade entre leitores.
+O BookLog é uma aplicação em terminal para modelar recomendações de livros com grafos. Cada livro é um vértice, cada recomendação é uma aresta direcionada e o peso indica a força da indicação entre duas obras.
 
-A aplicacao foi feita para rodar no terminal e segue a estrutura pedida na disciplina. Alem de ler e gravar o arquivo do grafo, o programa permite alterar vertices e arestas, exibir a lista de adjacencia, analisar a conexidade do digrafo e gerar uma cadeia de recomendacao a partir de um livro inicial.
+O grafo é do tipo 6, ou seja, orientado com peso na aresta. A base atual contém 85 vértices e 336 arestas.
 
-## Problema abordado
+## Modelagem
 
-Na pratica, recomendacoes de leitura nao acontecem de forma aleatoria. Elas costumam surgir de relacoes entre obras: livros da mesma serie, universos parecidos, temas proximos ou titulos frequentemente associados por leitores. O BookLog traduz esse comportamento para um grafo, em que cada relacao de recomendacao aponta de um livro para outro com uma intensidade associada.
+- Vértices: livros.
+- Arestas direcionadas: recomendações entre livros.
+- Pesos: força da recomendação, de 1 a 100.
+- Estrutura usada no código: lista de adjacência.
+- Arquivo principal da base: `grafo.txt`.
 
-Com isso, o projeto transforma um problema cotidiano em uma estrutura formal que pode ser armazenada, manipulada e analisada com conceitos de Teoria dos Grafos.
+## Funcionalidades
 
-## Modelagem em grafo
+- Leitura e gravação do arquivo `grafo.txt`.
+- Inserção e remoção de vértices.
+- Inserção e remoção de arestas.
+- Exibição do conteúdo do arquivo.
+- Exibição do grafo em lista de adjacência.
+- Classificação de conexidade e geração do grafo reduzido.
+- Cadeia de recomendação a partir de um livro inicial.
+- Análise de graus dos vértices.
+- Coloração gulosa no grafo subjacente não orientado.
+- Verificação de propriedades eulerianas.
+- Investigação hamiltoniana heurística.
+- Resumo geral das análises.
 
-- Vertices: livros.
-- Arestas direcionadas: recomendacoes entre livros.
-- Pesos: forca da recomendacao, em escala de 1 a 100.
-- Tipo do grafo: tipo 6, ou seja, grafo orientado com peso na aresta.
+## Técnicas da Parte 3
 
-Cada vertice guarda um identificador numerico e o titulo do livro. Cada aresta registra origem, destino e peso. A implementacao usa lista de adjacencia com dicionarios, o que deixa a manipulacao do grafo simples e adequada ao porte do trabalho.
-
-## Funcionalidades implementadas
-
-- Ler dados do arquivo `grafo.txt`
-- Gravar dados no arquivo `grafo.txt`
-- Inserir vertice
-- Inserir aresta
-- Remover vertice
-- Remover aresta
-- Mostrar conteudo do arquivo
-- Mostrar grafo
-- Apresentar conexidade e grafo reduzido
-- Gerar cadeia de recomendacao de livros
-- Encerrar aplicacao
-
-## Estrutura do repositorio
-
-- `grafo.txt`: base inicial do grafo no formato exigido pelo enunciado.
-- `src/`: codigo-fonte da aplicacao.
-- `src/main.py`: menu principal e integracao das funcoes.
-- `src/grafo.py`: estrutura do grafo e operacoes sobre vertices e arestas.
-- `src/arquivo_grafo.py`: leitura, gravacao e exibicao do arquivo `grafo.txt`.
-- `src/algoritmos.py`: conexidade, componentes fortemente conexas, grafo reduzido e cadeia de recomendacao.
-- `src/interface.py`: apresentacao do menu e funcoes auxiliares de entrada e saida.
-- `docs/`: materiais de apoio para entrega, relatorio e testes.
-- `exemplos/`: exemplo textual da saida do menu.
+- Cadeia de recomendação: escolhe, a cada passo, a aresta de maior peso para um livro ainda não visitado.
+- Análise de graus: calcula graus de entrada, saída, total, médias e ranking dos livros mais conectados.
+- Coloração gulosa: aplica cores no grafo subjacente não orientado e valida conflitos.
+- Propriedades eulerianas: verifica conectividade fraca e equilíbrio entre grau de entrada e saída.
+- Investigação hamiltoniana: tenta construir um caminho sem repetição usando uma heurística gulosa.
 
 ## Como executar
-
-1. Abrir o terminal na raiz do repositorio.
-2. Executar:
 
 ```bash
 python src/main.py
 ```
 
-Se o comando `python` nao estiver disponivel, basta usar o executavel equivalente do Python 3 instalado na maquina.
+## Scripts auxiliares
 
-## Exemplo de uso
+Validar `grafo.txt` e os requisitos mínimos:
 
-Um uso comum da aplicacao e:
+```bash
+python scripts/validar_projeto.py
+```
 
-1. Ler o arquivo `grafo.txt`.
-2. Mostrar o grafo em lista de adjacencia.
-3. Consultar a conexidade e o grafo reduzido.
-4. Informar o id de um livro inicial e a quantidade maxima de recomendacoes para gerar a cadeia.
+Gerar o arquivo de resultados:
+
+```bash
+python scripts/gerar_resultados.py
+```
+
+O resultado é salvo em `resultados/analise_grafo.txt`.
+
+## Estrutura do repositório
+
+```text
+README.md
+requirements.txt
+grafo.txt
+.gitignore
+
+assets/
+  booklog-logo.svg
+  booklog-banner.svg
+
+src/
+  main.py
+  grafo.py
+  arquivo_grafo.py
+  algoritmos.py
+  interface.py
+  analises.py
+
+docs/
+  modelagem.md
+  parte3.md
+  roteiro_testes.md
+  roteiro_video.md
+  checklist_entrega.md
+
+exemplos/
+  exemplo_menu.txt
+  exemplo_cadeia_recomendacao.txt
+  exemplo_analises.txt
+
+scripts/
+  validar_projeto.py
+  gerar_resultados.py
+
+resultados/
+  analise_grafo.txt
+```
 
 ## ODS contemplados
 
-### ODS 4 - Educacao de Qualidade
+### ODS 4 - Educação de Qualidade
 
-O projeto se relaciona com o ODS 4 por incentivar a descoberta de novas leituras e organizar recomendacoes de forma clara. Mesmo sendo um trabalho academico, a ideia pode ser aplicada em contextos de apoio a leitura, ampliando o contato com obras de diferentes estilos e series.
+O projeto se relaciona ao ODS 4 por organizar recomendações de leitura e incentivar a descoberta de novas obras. A modelagem pode apoiar atividades de leitura, curadoria e exploração de repertório literário.
 
-### ODS 10 - Reducao das Desigualdades
+### ODS 10 - Redução das Desigualdades
 
-O BookLog tambem dialoga com o ODS 10 ao propor um mecanismo simples e transparente de recomendacao. Em vez de depender apenas de listas fechadas ou curadorias pouco visiveis, o grafo torna explicitas as relacoes entre livros e pode servir de base para indicacoes mais acessiveis.
+O BookLog também se conecta ao ODS 10 por propor uma forma simples e transparente de recomendação. As relações entre livros ficam visíveis no grafo, o que facilita o acesso a indicações de leitura sem depender apenas de listas fechadas.
 
-## Situacao atual
+## Observações
 
-O repositorio ja conta com uma base funcional para testes no terminal. O grafo inicial possui 85 vertices e 336 arestas, o menu esta operante e as funcionalidades principais do enunciado foram implementadas.
-
+- O projeto não possui dependências externas obrigatórias.
+- A investigação hamiltoniana é heurística e não prova a inexistência de caminho hamiltoniano.
+- O relatório final e o vídeo de apresentação são materiais externos ao código e devem seguir o formato solicitado pela disciplina.

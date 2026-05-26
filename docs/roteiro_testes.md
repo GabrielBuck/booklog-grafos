@@ -76,3 +76,38 @@
    Resultado esperado: sequencia de recomendacoes com pesos.
 2. Escolher `k` com id inexistente.
    Resultado esperado: mensagem de erro informando id invalido.
+
+## l) Analisar graus dos vertices
+
+1. Ler o arquivo e escolher `l`.
+   Resultado esperado: maiores graus, medias e top 10 vertices por grau total.
+2. Inserir um vertice sem arestas e escolher `l`.
+   Resultado esperado: o vertice nao interfere nos maiores graus e aparece com grau zero na estrutura do grafo.
+
+## m) Aplicar coloracao gulosa
+
+1. Ler o arquivo e escolher `m`.
+   Resultado esperado: quantidade de cores usadas e grupos por cor.
+2. Conferir a linha de validacao.
+   Resultado esperado: nenhuma inconsistencia entre vertices adjacentes.
+
+## n) Verificar propriedades eulerianas
+
+1. Ler o arquivo e escolher `n`.
+   Resultado esperado: indicacao sobre circuito e percurso euleriano.
+2. Conferir a lista de vertices desequilibrados.
+   Resultado esperado: vertices com diferenca entre entrada e saida aparecem com seus graus.
+
+## o) Investigar caminho hamiltoniano
+
+1. Ler o arquivo e escolher `o`.
+   Resultado esperado: maior caminho encontrado pela heuristica.
+2. Conferir a observacao final.
+   Resultado esperado: a saida deixa claro que a heuristica nao prova inexistencia.
+
+## p) Gerar resumo das analises do grafo
+
+1. Ler o arquivo e escolher `p`.
+   Resultado esperado: resumo curto com tamanho do grafo, conexidade, graus, coloracao, propriedades eulerianas e caminho hamiltoniano.
+2. Usar a saida para print do relatorio ou video.
+   Resultado esperado: informacoes principais reunidas em uma tela objetiva.

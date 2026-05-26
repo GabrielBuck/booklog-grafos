@@ -1,0 +1,13 @@
+RESUMO DAS ANALISES DO GRAFO
+
+Tipo do grafo: 6 (orientado com peso na aresta)
+Quantidade de vertices: 85
+Quantidade de arestas: 336
+Conexidade: C1
+Componentes fortemente conexas: 6
+Maior grau de saida: 7 "Quatro" (5)
+Maior grau de entrada: 67 "A Vida Invisivel de Addie LaRue" (6)
+Cores usadas na coloracao gulosa: 5
+Circuito euleriano: nao
+Percurso euleriano aberto: nao
+Maior caminho da investigacao hamiltoniana: 63 vertices
