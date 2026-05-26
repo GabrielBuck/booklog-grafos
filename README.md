@@ -9,6 +9,18 @@
 ![Arestas](https://img.shields.io/badge/336-arestas-56616a)
 ![Status](https://img.shields.io/badge/Status-Parte%203%20finalizada-2f5d62)
 
+## Acesso rápido
+
+| Página | Conteúdo |
+|---|---|
+| [Resultados da Parte 3](docs/resultados.md) | Resumo do grafo, técnicas aplicadas e interpretação das análises |
+| [Modelagem do problema](docs/modelagem.md) | Explicação de vértices, arestas, pesos e tipo 6 |
+| [Técnicas da Parte 3](docs/parte3.md) | Descrição das análises implementadas no menu |
+| [Roteiro de testes](docs/roteiro_testes.md) | Cenários para validar e registrar prints |
+| [Checklist de entrega](docs/checklist_entrega.md) | Itens prontos e pendências externas |
+| [Resultado completo das análises](resultados/analise_grafo.txt) | Saída gerada pelo script de resultados |
+| [Código principal](src/main.py) | Menu e integração da aplicação |
+
 ## Informações acadêmicas
 
 - Disciplina: Teoria dos Grafos - Turma 6G

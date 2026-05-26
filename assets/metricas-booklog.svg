@@ -1,11 +1,11 @@
-<svg width="960" height="270" viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Metricas principais do BookLog">
+<svg width="960" height="330" viewBox="0 0 960 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Metricas principais do BookLog e acesso aos documentos">
   <style>
     .titulo{font:700 30px Georgia,serif;fill:#17324d}
     .label{font:15px Arial,sans-serif;fill:#5b6670}
     .numero{font:700 34px Arial,sans-serif;fill:#17324d}
     .card{fill:#ffffff;stroke:#d9e0e5;stroke-width:2}
   </style>
-  <rect width="960" height="270" rx="18" fill="#f6f8f9"/>
+  <rect width="960" height="330" rx="18" fill="#f6f8f9"/>
   <text x="42" y="54" class="titulo">Resumo da base BookLog</text>
   <text x="42" y="82" class="label">Grafo direcionado ponderado para recomendacao de livros</text>
 
@@ -35,4 +35,7 @@
     <path d="M476 116 C512 90 570 90 610 116"/>
     <path d="M648 116 C690 88 752 88 792 116"/>
   </g>
+
+  <rect x="42" y="244" width="876" height="48" rx="14" fill="#ffffff" stroke="#d9e0e5" stroke-width="2"/>
+  <text x="66" y="274" class="label">No README, use Acesso rapido para abrir: docs/resultados.md, docs/modelagem.md, docs/parte3.md e resultados/analise_grafo.txt</text>
 </svg>
