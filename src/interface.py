@@ -14,29 +14,32 @@ Historico:
 
 from __future__ import annotations
 
+from pathlib import Path
+
 
 def exibir_titulo() -> str:
     return "\n".join(
         [
             "=" * 70,
-            "BOOKLOG - SISTEMA DE RECOMENDAÇÃO DE LIVROS POR GRAFOS",
+            "BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS",
             "=" * 70,
         ]
     )
 
 
 def exibir_menu(caminho_grafo: str) -> str:
+    nome_arquivo = Path(caminho_grafo).name or "grafo.txt"
     return "\n".join(
         [
             exibir_titulo(),
-            f"Arquivo padrao: {caminho_grafo}",
+            f"Arquivo padrao: {nome_arquivo}",
             "",
             "a) Ler dados do arquivo grafo.txt",
             "b) Gravar dados no arquivo grafo.txt",
             "c) Inserir vertice",
             "d) Inserir aresta",
-            "e) Remove vertice",
-            "f) Remove aresta",
+            "e) Remover vertice",
+            "f) Remover aresta",
             "g) Mostrar conteudo do arquivo",
             "h) Mostrar grafo",
             "i) Apresentar a conexidade do grafo e o reduzido",

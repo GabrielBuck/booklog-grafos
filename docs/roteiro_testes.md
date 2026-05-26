@@ -28,14 +28,14 @@
 2. Tentar inserir aresta com um vertice inexistente.
    Resultado esperado: mensagem de erro apropriada.
 
-## e) Remove vertice
+## e) Remover vertice
 
 1. Remover um vertice existente.
    Resultado esperado: vertice removido e arestas associadas apagadas.
 2. Tentar remover um vertice inexistente.
    Resultado esperado: mensagem de erro apropriada.
 
-## f) Remove aresta
+## f) Remover aresta
 
 1. Remover uma aresta existente.
    Resultado esperado: aresta removida com sucesso.

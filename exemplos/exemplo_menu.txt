@@ -1,14 +1,14 @@
 ======================================================================
-BOOKLOG - SISTEMA DE RECOMENDAÇÃO DE LIVROS POR GRAFOS
+BOOKLOG - SISTEMA DE RECOMENDACAO DE LIVROS POR GRAFOS
 ======================================================================
-Arquivo padrao: C:\Users\usuario\Documents\GitHub\booklog-grafos\grafo.txt
+Arquivo padrao: grafo.txt
 
 a) Ler dados do arquivo grafo.txt
 b) Gravar dados no arquivo grafo.txt
 c) Inserir vertice
 d) Inserir aresta
-e) Remove vertice
-f) Remove aresta
+e) Remover vertice
+f) Remover aresta
 g) Mostrar conteudo do arquivo
 h) Mostrar grafo
 i) Apresentar a conexidade do grafo e o reduzido

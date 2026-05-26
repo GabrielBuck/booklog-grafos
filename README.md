@@ -61,7 +61,7 @@ O grafo é do tipo 6, ou seja, orientado com peso na aresta. A base atual conté
 python src/main.py
 ```
 
-## Scripts auxiliares
+## Como validar
 
 Validar `grafo.txt` e os requisitos mínimos:
 
