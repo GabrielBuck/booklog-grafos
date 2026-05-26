@@ -27,8 +27,11 @@
 - [x] Script para gerar arquivo de resultados
 - [x] README com modelagem, execucao e ODS
 - [x] Documentacao basica em `docs/`
+- [x] Pagina de resultados em `docs/resultados.md`
 - [x] Exemplo de saida de menu em `exemplos/`
 - [x] Cabecalho nos arquivos-fonte
+- [x] Assets visuais do projeto em `assets/`
+- [x] Arquivo de resultados em `resultados/analise_grafo.txt`
 
 ## Pontos externos ao codigo
 
@@ -36,3 +39,4 @@
 - Gerar ou atualizar a imagem do grafo no Graph Online.
 - Separar prints das opcoes do menu para o relatorio.
 - Gravar o video de apresentacao conforme orientacao da disciplina.
+- Publicar o video no YouTube, caso esse formato seja solicitado.

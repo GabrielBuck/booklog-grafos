@@ -1,0 +1,38 @@
+<svg width="960" height="270" viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Metricas principais do BookLog">
+  <style>
+    .titulo{font:700 30px Georgia,serif;fill:#17324d}
+    .label{font:15px Arial,sans-serif;fill:#5b6670}
+    .numero{font:700 34px Arial,sans-serif;fill:#17324d}
+    .card{fill:#ffffff;stroke:#d9e0e5;stroke-width:2}
+  </style>
+  <rect width="960" height="270" rx="18" fill="#f6f8f9"/>
+  <text x="42" y="54" class="titulo">Resumo da base BookLog</text>
+  <text x="42" y="82" class="label">Grafo direcionado ponderado para recomendacao de livros</text>
+
+  <rect class="card" x="42" y="116" width="150" height="104" rx="16"/>
+  <text x="68" y="158" class="numero">85</text>
+  <text x="68" y="190" class="label">vertices</text>
+
+  <rect class="card" x="214" y="116" width="150" height="104" rx="16"/>
+  <text x="240" y="158" class="numero">336</text>
+  <text x="240" y="190" class="label">arestas</text>
+
+  <rect class="card" x="386" y="116" width="150" height="104" rx="16"/>
+  <text x="412" y="158" class="numero">6</text>
+  <text x="412" y="190" class="label">tipo do grafo</text>
+
+  <rect class="card" x="558" y="116" width="150" height="104" rx="16"/>
+  <text x="584" y="158" class="numero">Py</text>
+  <text x="584" y="190" class="label">Python 3.11+</text>
+
+  <rect class="card" x="730" y="116" width="188" height="104" rx="16"/>
+  <text x="756" y="158" class="numero">Adj</text>
+  <text x="756" y="190" class="label">lista de adjacencia</text>
+
+  <g stroke="#8a3342" stroke-width="3" fill="none">
+    <path d="M132 116 C160 90 220 88 256 116"/>
+    <path d="M304 116 C342 88 400 88 438 116"/>
+    <path d="M476 116 C512 90 570 90 610 116"/>
+    <path d="M648 116 C690 88 752 88 792 116"/>
+  </g>
+</svg>

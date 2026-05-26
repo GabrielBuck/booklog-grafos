@@ -1,0 +1,46 @@
+<svg width="960" height="300" viewBox="0 0 960 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxo da cadeia de recomendacao">
+  <defs>
+    <marker id="seta-fluxo" markerWidth="11" markerHeight="11" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#17324d"/>
+    </marker>
+    <style>
+      .titulo{font:700 30px Georgia,serif;fill:#17324d}
+      .texto{font:16px Arial,sans-serif;fill:#53606a}
+      .etapa{font:700 17px Arial,sans-serif;fill:#17324d}
+      .caixa{fill:#ffffff;stroke:#d9e0e5;stroke-width:2}
+      .linha{stroke:#17324d;stroke-width:3;marker-end:url(#seta-fluxo)}
+      .peso{font:700 14px Arial,sans-serif;fill:#8a3342}
+    </style>
+  </defs>
+  <rect width="960" height="300" rx="18" fill="#f6f8f9"/>
+  <text x="42" y="54" class="titulo">Fluxo da cadeia de recomendacao</text>
+  <text x="42" y="82" class="texto">A cada passo, o sistema escolhe a aresta de maior peso para um livro ainda nao visitado.</text>
+
+  <rect class="caixa" x="46" y="128" width="150" height="86" rx="16"/>
+  <text x="72" y="164" class="etapa">Livro inicial</text>
+  <text x="72" y="190" class="texto">id informado</text>
+
+  <line class="linha" x1="196" y1="171" x2="286" y2="171"/>
+  <text x="220" y="154" class="peso">maior peso</text>
+
+  <rect class="caixa" x="296" y="128" width="150" height="86" rx="16"/>
+  <text x="324" y="164" class="etapa">Proximo livro</text>
+  <text x="324" y="190" class="texto">sem repeticao</text>
+
+  <line class="linha" x1="446" y1="171" x2="536" y2="171"/>
+  <text x="468" y="154" class="peso">nova aresta</text>
+
+  <rect class="caixa" x="546" y="128" width="150" height="86" rx="16"/>
+  <text x="576" y="164" class="etapa">Recomendacao</text>
+  <text x="576" y="190" class="texto">continua</text>
+
+  <line class="linha" x1="696" y1="171" x2="786" y2="171"/>
+  <text x="720" y="154" class="peso">limite</text>
+
+  <rect class="caixa" x="796" y="128" width="122" height="86" rx="16"/>
+  <text x="824" y="164" class="etapa">Cadeia</text>
+  <text x="824" y="190" class="texto">final</text>
+
+  <path d="M620 224 C520 266 336 266 370 218" stroke="#2f5d62" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+  <text x="404" y="258" class="texto">repete enquanto houver destino valido</text>
+</svg>

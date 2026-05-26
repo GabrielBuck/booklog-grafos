@@ -24,6 +24,8 @@ O BookLog é uma aplicação em terminal para modelar recomendações de livros 
 
 O grafo é do tipo 6, ou seja, orientado com peso na aresta. A base atual contém 85 vértices e 336 arestas.
 
+![Resumo do grafo](assets/metricas-booklog.svg)
+
 ## Modelagem
 
 - Vértices: livros.
@@ -54,6 +56,10 @@ O grafo é do tipo 6, ou seja, orientado com peso na aresta. A base atual conté
 - Coloração gulosa: aplica cores no grafo subjacente não orientado e valida conflitos.
 - Propriedades eulerianas: verifica conectividade fraca e equilíbrio entre grau de entrada e saída.
 - Investigação hamiltoniana: tenta construir um caminho sem repetição usando uma heurística gulosa.
+
+## Resultados
+
+Os principais resultados da Parte 3 estão organizados em [`docs/resultados.md`](docs/resultados.md). O arquivo apresenta o resumo do grafo, as técnicas aplicadas e a interpretação das análises.
 
 ## Como executar
 
@@ -88,6 +94,9 @@ grafo.txt
 assets/
   booklog-logo.svg
   booklog-banner.svg
+  grafo-resumo.svg
+  metricas-booklog.svg
+  fluxo-recomendacao.svg
 
 src/
   main.py
@@ -100,6 +109,7 @@ src/
 docs/
   modelagem.md
   parte3.md
+  resultados.md
   roteiro_testes.md
   roteiro_video.md
   checklist_entrega.md

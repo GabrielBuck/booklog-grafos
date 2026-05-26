@@ -1,0 +1,72 @@
+<svg width="960" height="520" viewBox="0 0 960 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visao simplificada do grafo BookLog">
+  <defs>
+    <marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .titulo{font:700 30px Georgia,serif;fill:#17324d}
+      .sub{font:16px Arial,sans-serif;fill:#56616a}
+      .rotulo{font:700 18px Arial,sans-serif;fill:#17324d}
+      .no{stroke:#ffffff;stroke-width:3}
+      .aresta{stroke:#334155;stroke-width:2.5;fill:none;marker-end:url(#seta);opacity:.72}
+      .peso{font:12px Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect width="960" height="520" rx="18" fill="#f6f8f9"/>
+  <text x="52" y="58" class="titulo">BookLog: grafo de recomendacao</text>
+  <text x="52" y="86" class="sub">Representacao simplificada com clusters de livros e arestas direcionadas ponderadas.</text>
+
+  <rect x="48" y="130" width="232" height="280" rx="22" fill="#e8eef3"/>
+  <rect x="270" y="110" width="260" height="312" rx="22" fill="#eef5f0"/>
+  <rect x="520" y="140" width="210" height="250" rx="22" fill="#f4ecee"/>
+  <rect x="720" y="96" width="190" height="330" rx="22" fill="#f5f1e8"/>
+
+  <text x="82" y="164" class="rotulo">Distopia</text>
+  <text x="308" y="146" class="rotulo">Fantasia</text>
+  <text x="558" y="174" class="rotulo">Romance</text>
+  <text x="758" y="132" class="rotulo">Series</text>
+
+  <path class="aresta" d="M150 225 C260 185 310 195 370 220"/>
+  <path class="aresta" d="M420 250 C500 242 540 235 602 244"/>
+  <path class="aresta" d="M665 285 C720 276 748 268 792 248"/>
+  <path class="aresta" d="M806 334 C690 382 520 398 420 345"/>
+  <path class="aresta" d="M210 318 C300 355 358 362 442 334"/>
+  <path class="aresta" d="M454 184 C585 104 700 116 802 176"/>
+  <path class="aresta" d="M610 205 C500 168 380 160 208 185"/>
+
+  <text x="256" y="196" class="peso">92</text>
+  <text x="505" y="232" class="peso">84</text>
+  <text x="720" y="258" class="peso">77</text>
+  <text x="612" y="396" class="peso">81</text>
+  <text x="316" y="352" class="peso">88</text>
+  <text x="640" y="116" class="peso">79</text>
+  <text x="440" y="150" class="peso">86</text>
+
+  <g fill="#2f5d62">
+    <circle class="no" cx="118" cy="210" r="18"/>
+    <circle class="no" cx="188" cy="184" r="14"/>
+    <circle class="no" cx="218" cy="302" r="16"/>
+    <circle class="no" cx="134" cy="346" r="13"/>
+  </g>
+  <g fill="#3f7b73">
+    <circle class="no" cx="370" cy="220" r="18"/>
+    <circle class="no" cx="462" cy="184" r="15"/>
+    <circle class="no" cx="442" cy="334" r="17"/>
+    <circle class="no" cx="338" cy="306" r="14"/>
+  </g>
+  <g fill="#8a3342">
+    <circle class="no" cx="602" cy="244" r="17"/>
+    <circle class="no" cx="666" cy="286" r="15"/>
+    <circle class="no" cx="584" cy="330" r="14"/>
+    <circle class="no" cx="640" cy="202" r="13"/>
+  </g>
+  <g fill="#b7863b">
+    <circle class="no" cx="802" cy="176" r="17"/>
+    <circle class="no" cx="792" cy="248" r="15"/>
+    <circle class="no" cx="830" cy="334" r="18"/>
+    <circle class="no" cx="770" cy="374" r="13"/>
+  </g>
+
+  <rect x="52" y="452" width="856" height="36" rx="12" fill="#ffffff" stroke="#d7dee3"/>
+  <text x="74" y="476" class="sub">Nos representam livros; setas representam recomendacoes; numeros indicam pesos das arestas.</text>
+</svg>
